@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    font-family: "DM Sans";
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.container {
+    width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.row {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: -12px;
+    margin-right: -12px;
+}
+
+.col-12{
+    width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+
+.heading {
+
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: -0.4px;
+    color: #1E0E62;
+    padding-bottom: 15px;
+
+
+}
+
+p {
+    color: #15143966;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    padding-bottom: 20px;
+
+}
+
+.number {
+
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    color: #1E0E62;
+}
+
+.text {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    color: #1E0E62;
+}
+
+.line {
+    border: 2px solid #EBEAED;
+    width: 400px;
+    margin-top: 40px;
+}
+
+h5 {
+    padding-top: 20px;
+    font-weight: 500;
+    font-size: 22px;
+    color: #1E0E62;
+}
+
+map {
+
+    width: 350px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+
+.heading3 {
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: -0.4px;
+    color: #1E0E62;
+}
+
+h6 {
+    padding-top: 15px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #15143966;
+    padding-bottom: 20px;
+
+
+}
+
+.card {
+    padding-left: 40px;
+    align-items: center;
+    background: #EBEAED;
+    border-radius: 10px;
+    width: 450px;
+    height: 400px;
+
+}
+
+.always {
+    padding-top: 20px;
+    padding-left: 40px;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #1E0E62;
+}
+
+.mail {
+    padding-top: 20px;
+    padding-left: 40px;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 2px solid #EBEAED;
+    border-radius: 100px;
+}
+
+.text {
+    padding-top: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+
+}
+
+.pt-100 {
+    padding-top: 100px;
+}
+
+
+
+.msg {
+    padding-top: 20px;
+    padding-left: 40px;
+    width: 370px;
+    height: 170px;
+    border-radius: 10px;
+    border-width: 2px;
+    border: 2px solid #EBEAED;
+
+}
+
+
+
+.send {
+    background: #25DAC5;
+    border-radius: 100px;
+    width: 90px;
+    height: 50px;
+    border: none;
+    color: #ffffff;
+    justify-content: center;
+}
+
+.align item center {
+    align-items: center;
+    justify-items: center;
+}
+
+.d-flex {
+    display: flex;
+}
+
+@media (min-width:768px) {
+    .col-md-6 {
+        width: 50%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+}
